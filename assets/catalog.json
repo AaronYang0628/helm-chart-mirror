@@ -1287,10 +1287,29 @@
         "https://github.com/ben-wangz/k8s-at-home/tree/main/application/sub2api"
       ],
       "icon": null,
-      "latestVersion": "0.1.37",
-      "appVersion": "0.2.32",
-      "versionCount": 27,
+      "latestVersion": "0.1.38",
+      "appVersion": "0.2.33",
+      "versionCount": 28,
       "versions": [
+        {
+          "version": "0.1.38",
+          "appVersion": "0.2.33",
+          "created": "2026-12-27T14:30:00.970568518Z",
+          "urls": [
+            "sub2api/sub2api-0.1.38.tgz"
+          ],
+          "description": "Sub2API AI API gateway platform",
+          "home": "https://github.com/ben-wangz/k8s-at-home",
+          "sources": [
+            "https://github.com/ben-wangz/k8s-at-home/tree/main/application/sub2api"
+          ],
+          "keywords": [
+            "sub2api",
+            "ai",
+            "gateway"
+          ],
+          "icon": null
+        },
         {
           "version": "0.1.37",
           "appVersion": "0.2.32",
